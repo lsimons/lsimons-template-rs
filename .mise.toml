@@ -26,7 +26,7 @@ lockfile = true
 # matching `minimum_release_age` above), so read the diff of those PRs
 # like any other. Pinning rust here is a supply-chain pin, not an MSRV.
 [tools]
-rust = "1.100.0"
+rust = "1.100.1"
 # Used by `mise run audit`; must match `version:` in the workflow's
 # zizmor job. Renovate bumps both (mise manager here, github-actions
 # manager there); check that they still match when reviewing its PR.
@@ -40,7 +40,7 @@ shellcheck = "0.11.0"
 # Cargo.lock against the RustSec advisory database and enforces the
 # source policy in deny.toml. Not in mise's registry under a short name,
 # hence the explicit aqua backend.
-"aqua:EmbarkStudios/cargo-deny" = "0.22.1"
+"aqua:EmbarkStudios/cargo-deny" = "0.22.2"
 
 [env]
 CARGO_TERM_COLOR = "always"

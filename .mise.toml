@@ -35,12 +35,12 @@ zizmor = "1.33.1"
 # `run:` blocks in workflows, and silently skips that half if shellcheck
 # is missing, so it is pinned here too rather than left to the host.
 actionlint = "1.7.12"
-shellcheck = "0.11.0"
+shellcheck = "0.12.0"
 # Used by `mise run audit` and by the `cargo-deny` CI job: checks
 # Cargo.lock against the RustSec advisory database and enforces the
 # source policy in deny.toml. Not in mise's registry under a short name,
 # hence the explicit aqua backend.
-"aqua:EmbarkStudios/cargo-deny" = "0.22.2"
+"aqua:EmbarkStudios/cargo-deny" = "0.22.3"
 
 [env]
 CARGO_TERM_COLOR = "always"
